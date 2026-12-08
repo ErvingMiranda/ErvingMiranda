@@ -9,7 +9,7 @@
 
 Soy estudiante de Ingeniería en Sistemas en la Universidad Americana (UAM), en Managua, Nicaragua. En mis proyectos combino la programación con herramientas de IA: defino objetivos, diseño soluciones, participo en el desarrollo y reviso los resultados antes de integrarlos.
 
-Python · Java · C# &nbsp;—&nbsp; actualmente trabajando en **Maestro** y [PyGebra](https://github.com/Collado-Labs/Algebra-Lineal).
+Python · Java · C# &nbsp;—&nbsp; actualmente trabajando en [Maestro](https://github.com/ErvingMiranda/Maestro-CLI) y [PyGebra](https://github.com/Collado-Labs/Algebra-Lineal).
 
 ## Proyectos destacados
 
@@ -32,7 +32,7 @@ Una aplicación web pensada para usarse desde el celular que conecta a clientes 
 Una calculadora educativa de álgebra lineal que muestra cada paso en lugar de dar solo el resultado: reducción por filas, LU, Cramer, inversas, búsqueda de raíces y operaciones con conjuntos, con fracciones exactas y algoritmos escritos a mano en Python estándar. Se distribuye como un instalador para Windows que funciona sin internet, y lleva 20 versiones publicadas y 100 archivos de pruebas. Es el proyecto donde trabajo como orquestador de agentes de IA.<br>
 <sub>Con rodolfo-collado y agentes de IA · Python · repositorio de Collado-Labs: <a href="https://github.com/Collado-Labs/Algebra-Lineal">Algebra-Lineal</a></sub>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/maestro-es-dark.svg"><img src="assets/maestro-es-light.svg" alt="Maestro"></picture>
+<a href="https://github.com/ErvingMiranda/Maestro-CLI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/maestro-es-dark.svg"><img src="assets/maestro-es-light.svg" alt="Maestro"></picture></a>
 
 Una caja de herramientas local para Windows que acompaña mi trabajo con Claude Code y Codex CLI: abre documentos en su propio visor, explora lo que produjeron los agentes, diagnostica el entorno y lleva el repositorio a Orca para orquestar. Si Orca no está disponible, ofrece un núcleo nativo de respaldo en la terminal, donde las tareas que escriben código trabajan en un worktree aislado. Nunca hace commit, push ni merge por su cuenta.<br>
 <sub>Proyecto individual con agentes de IA · Windows PowerShell, WPF</sub>
