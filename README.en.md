@@ -9,19 +9,16 @@
 
 I'm a Systems Engineering student at Universidad Americana (UAM) in Managua, Nicaragua. In my projects I combine programming with AI tools: I set goals, design solutions, take part in development, and review the results before merging them.
 
-Python · Java · C# &nbsp;—&nbsp; currently working on [PyGebra](https://github.com/Collado-Labs/Algebra-Lineal).
+Python · Java · C# &nbsp;—&nbsp; currently working on **Maestro** and [PyGebra](https://github.com/Collado-Labs/Algebra-Lineal).
 
 ## Selected work
 
-<a href="https://github.com/ErvingMiranda/PROMPTY"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/prompty-en-dark.svg"><img src="assets/prompty-en-light.svg" alt="PROMPTY"></picture></a>
+<strong>Prompty</strong><br>My first desktop assistant. The original project is now a private archive.
 
-A desktop voice assistant written in Python: it listens, talks back, searches the web, plays music and manages users with different permission levels, behind a PyQt6 interface. It is my first ambitious project — I rewrote it four times (1.0 → 3.0) while learning how to structure software in layers.<br>
-<sub>Solo project · Python, PyQt6, SpeechRecognition, pyttsx3 · <a href="https://github.com/ErvingMiranda/PROMPTY">ErvingMiranda/PROMPTY</a></sub>
+<a href="https://github.com/ErvingMiranda/MyPlanU-NullException"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/myplanu-en-dark.svg"><img src="assets/myplanu-en-light.svg" alt="MyPlanU"></picture></a>
 
-<a href="https://github.com/ErvingMiranda/MyPlanU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/myplanu-en-dark.svg"><img src="assets/myplanu-en-light.svg" alt="MyPlanU"></picture></a>
-
-A collaborative planner for students: goals, events, reminders and shared activities. It began at a hackathon with team FluxBoard as a FastAPI + Expo app, and we rebuilt it for a university course with team NullException in .NET MAUI, with a light version of PROMPTY embedded as its assistant.<br>
-<sub>Two teams · FastAPI, SQLModel, Expo → C#, .NET MAUI, SQLite · <a href="https://github.com/ErvingMiranda/MyPlanU">ErvingMiranda/MyPlanU</a> · <a href="https://github.com/ErvingMiranda/MyPlanU-NullException">MAUI rebuild</a></sub>
+A collaborative planner for students: goals, events, reminders and shared activities. It began at a hackathon with team FluxBoard as a FastAPI + Expo app, and we rebuilt it for a university course with team NullException in .NET MAUI, embedding PROMPTY Lite, a light version of team PROMPTY's assistant, with their permission. All three teams are credited in the project's README.<br>
+<sub>Three teams · C#, .NET MAUI, SQLite, Python · <a href="https://github.com/ErvingMiranda/MyPlanU-NullException">ErvingMiranda/MyPlanU-NullException</a></sub>
 
 <a href="https://github.com/robertofabiot/moica-hackathon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/moica-en-dark.svg"><img src="assets/moica-en-light.svg" alt="MOICA"></picture></a>
 
@@ -32,6 +29,11 @@ A web app designed to be used from a phone that connects clients with independen
 
 An educational calculator for linear algebra that shows every step instead of just the answer: row reduction, LU, Cramer, inverses, root-finding and set operations, with exact fractions and algorithms written by hand in standard Python. It ships as an offline Windows installer, with 20 releases and 100 test files so far. This is the project where I work as an orchestrator of AI agents.<br>
 <sub>With rodolfo-collado and AI agents · Python · repository owned by Collado-Labs: <a href="https://github.com/Collado-Labs/Algebra-Lineal">Algebra-Lineal</a></sub>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/maestro-en-dark.svg"><img src="assets/maestro-en-light.svg" alt="Maestro"></picture>
+
+A local Windows toolbox for my work with Claude Code and Codex CLI: it opens documents in its own viewer, explores what the agents produced, checks the environment, and hands the repository to Orca for orchestration. When Orca isn't available, it falls back to a native terminal core where code-writing tasks run in an isolated worktree. It never commits, pushes or merges on its own.<br>
+<sub>Solo project with AI agents · Windows PowerShell, WPF</sub>
 
 ## How I work
 

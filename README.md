@@ -9,19 +9,16 @@
 
 Soy estudiante de Ingeniería en Sistemas en la Universidad Americana (UAM), en Managua, Nicaragua. En mis proyectos combino la programación con herramientas de IA: defino objetivos, diseño soluciones, participo en el desarrollo y reviso los resultados antes de integrarlos.
 
-Python · Java · C# &nbsp;—&nbsp; actualmente trabajando en [PyGebra](https://github.com/Collado-Labs/Algebra-Lineal).
+Python · Java · C# &nbsp;—&nbsp; actualmente trabajando en **Maestro** y [PyGebra](https://github.com/Collado-Labs/Algebra-Lineal).
 
 ## Proyectos destacados
 
-<a href="https://github.com/ErvingMiranda/PROMPTY"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/prompty-es-dark.svg"><img src="assets/prompty-es-light.svg" alt="PROMPTY"></picture></a>
+<strong>Prompty</strong><br>Mi primer asistente de escritorio. El proyecto original queda como archivo privado.
 
-Un asistente de voz de escritorio hecho en Python: escucha, responde, busca en la web, reproduce música y maneja usuarios con distintos niveles de permiso, todo desde una interfaz en PyQt6. Es mi primer proyecto ambicioso: lo reescribí cuatro veces (de la 1.0 a la 3.0) mientras aprendía a organizar el software por capas.<br>
-<sub>Proyecto individual · Python, PyQt6, SpeechRecognition, pyttsx3 · <a href="https://github.com/ErvingMiranda/PROMPTY">ErvingMiranda/PROMPTY</a></sub>
+<a href="https://github.com/ErvingMiranda/MyPlanU-NullException"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/myplanu-es-dark.svg"><img src="assets/myplanu-es-light.svg" alt="MyPlanU"></picture></a>
 
-<a href="https://github.com/ErvingMiranda/MyPlanU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/myplanu-es-dark.svg"><img src="assets/myplanu-es-light.svg" alt="MyPlanU"></picture></a>
-
-Una agenda colaborativa para estudiantes: metas, eventos, recordatorios y actividades compartidas. Nació en un hackathon con el equipo FluxBoard, como una app en FastAPI + Expo, y la reconstruimos para una clase de la universidad con el equipo NullException en .NET MAUI, con una versión ligera de PROMPTY integrada como asistente.<br>
-<sub>Dos equipos · FastAPI, SQLModel, Expo → C#, .NET MAUI, SQLite · <a href="https://github.com/ErvingMiranda/MyPlanU">ErvingMiranda/MyPlanU</a> · <a href="https://github.com/ErvingMiranda/MyPlanU-NullException">versión en MAUI</a></sub>
+Una agenda colaborativa para estudiantes: metas, eventos, recordatorios y actividades compartidas. Nació en un hackathon con el equipo FluxBoard, como una app en FastAPI + Expo, y la reconstruimos para una clase de la universidad con el equipo NullException en .NET MAUI, con PROMPTY Lite, una versión ligera del asistente del equipo PROMPTY, integrada con su autorización. Los créditos de los tres equipos están en el README del proyecto.<br>
+<sub>Tres equipos · C#, .NET MAUI, SQLite, Python · <a href="https://github.com/ErvingMiranda/MyPlanU-NullException">ErvingMiranda/MyPlanU-NullException</a></sub>
 
 <a href="https://github.com/robertofabiot/moica-hackathon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/moica-es-dark.svg"><img src="assets/moica-es-light.svg" alt="MOICA"></picture></a>
 
@@ -32,6 +29,11 @@ Una aplicación web pensada para usarse desde el celular que conecta a clientes 
 
 Una calculadora educativa de álgebra lineal que muestra cada paso en lugar de dar solo el resultado: reducción por filas, LU, Cramer, inversas, búsqueda de raíces y operaciones con conjuntos, con fracciones exactas y algoritmos escritos a mano en Python estándar. Se distribuye como un instalador para Windows que funciona sin internet, y lleva 20 versiones publicadas y 100 archivos de pruebas. Es el proyecto donde trabajo como orquestador de agentes de IA.<br>
 <sub>Con rodolfo-collado y agentes de IA · Python · repositorio de Collado-Labs: <a href="https://github.com/Collado-Labs/Algebra-Lineal">Algebra-Lineal</a></sub>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/maestro-es-dark.svg"><img src="assets/maestro-es-light.svg" alt="Maestro"></picture>
+
+Una caja de herramientas local para Windows que acompaña mi trabajo con Claude Code y Codex CLI: abre documentos en su propio visor, explora lo que produjeron los agentes, diagnostica el entorno y lleva el repositorio a Orca para orquestar. Si Orca no está disponible, ofrece un núcleo nativo de respaldo en la terminal, donde las tareas que escriben código trabajan en un worktree aislado. Nunca hace commit, push ni merge por su cuenta.<br>
+<sub>Proyecto individual con agentes de IA · Windows PowerShell, WPF</sub>
 
 ## Cómo trabajo
 
