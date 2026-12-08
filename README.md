@@ -13,7 +13,9 @@ Python · Java · C# &nbsp;—&nbsp; actualmente trabajando en **Maestro** y [Py
 
 ## Proyectos destacados
 
-<strong>Prompty</strong><br>Mi primer asistente de escritorio. El proyecto original queda como archivo privado.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/prompty-es-dark.svg"><img src="assets/prompty-es-light.svg" alt="Prompty · en renovación"></picture>
+
+Mi primer asistente de escritorio. La versión original está archivada mientras preparo la siguiente.
 
 <a href="https://github.com/ErvingMiranda/MyPlanU-NullException"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/myplanu-es-dark.svg"><img src="assets/myplanu-es-light.svg" alt="MyPlanU"></picture></a>
 

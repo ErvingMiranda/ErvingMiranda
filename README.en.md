@@ -13,7 +13,9 @@ Python · Java · C# &nbsp;—&nbsp; currently working on **Maestro** and [PyGeb
 
 ## Selected work
 
-<strong>Prompty</strong><br>My first desktop assistant. The original project is now a private archive.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/prompty-en-dark.svg"><img src="assets/prompty-en-light.svg" alt="Prompty · being redesigned"></picture>
+
+My first desktop assistant. The original version is archived while I work on its successor.
 
 <a href="https://github.com/ErvingMiranda/MyPlanU-NullException"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/myplanu-en-dark.svg"><img src="assets/myplanu-en-light.svg" alt="MyPlanU"></picture></a>
 
