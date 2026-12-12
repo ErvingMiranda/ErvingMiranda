@@ -9,7 +9,7 @@
 
 Soy estudiante de Ingeniería en Sistemas en la Universidad Americana (UAM), en Managua, Nicaragua. En mis proyectos combino la programación con herramientas de IA: defino objetivos, diseño soluciones, participo en el desarrollo y reviso los resultados antes de integrarlos.
 
-Python · Java · C# &nbsp;—&nbsp; actualmente trabajando en [Maestro](https://github.com/ErvingMiranda/Maestro-CLI) y [PyGebra](https://github.com/Collado-Labs/Algebra-Lineal).
+Python · Java · C# &nbsp;—&nbsp; actualmente trabajando en [Maestro](https://github.com/ErvingMiranda/Maestro-CLI) y [PyGebra](https://github.com/Collado-Labs/PyGebra).
 
 ## Proyectos destacados
 
@@ -22,15 +22,15 @@ Mi primer asistente de escritorio. La versión original está archivada mientras
 Una agenda colaborativa para estudiantes: metas, eventos, recordatorios y actividades compartidas. Nació en un hackathon con el equipo FluxBoard, como una app en FastAPI + Expo, y la reconstruimos para una clase de la universidad con el equipo NullException en .NET MAUI, con PROMPTY Lite, una versión ligera del asistente del equipo PROMPTY, integrada con su autorización. Los créditos de los tres equipos están en el README del proyecto.<br>
 <sub>Tres equipos · C#, .NET MAUI, SQLite, Python · <a href="https://github.com/ErvingMiranda/MyPlanU-NullException">ErvingMiranda/MyPlanU-NullException</a></sub>
 
-<a href="https://github.com/robertofabiot/moica-hackathon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/moica-es-dark.svg"><img src="assets/moica-es-light.svg" alt="MOICA"></picture></a>
+<a href="https://github.com/ceiba-ni/moica"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/moica-es-dark.svg"><img src="assets/moica-es-light.svg" alt="MOICA"></picture></a>
 
-Una aplicación web pensada para usarse desde el celular que conecta a clientes con trabajadores independientes y pequeños oficios de Managua, y genera confianza entre ambos: verificación manual de identidad, seguimiento de solicitudes, chat después de aceptar el servicio y calificaciones mutuas. La desarrollamos en Nova Studios para el Hackathon Nicaragua 2026.<br>
-<sub>Proyecto en equipo (Nova Studios) · Java 21, Spring Boot, React, PostgreSQL · repositorio de robertofabiot: <a href="https://github.com/robertofabiot/moica-hackathon">moica-hackathon</a></sub>
+Una aplicación web pensada para usarse desde el celular que conecta a clientes con trabajadores independientes y pequeños oficios de Managua, y genera confianza entre ambos: verificación manual de identidad, seguimiento de solicitudes, chat después de aceptar el servicio y calificaciones mutuas. La desarrollamos para el Hackathon Nicaragua 2026 y hoy es un proyecto de Ceiba.<br>
+<sub>Proyecto en equipo (Ceiba) · Java 21, Spring Boot, React, PostgreSQL · repositorio de Ceiba: <a href="https://github.com/ceiba-ni/moica">moica</a></sub>
 
-<a href="https://github.com/Collado-Labs/Algebra-Lineal"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pygebra-es-dark.svg"><img src="assets/pygebra-es-light.svg" alt="PyGebra"></picture></a>
+<a href="https://github.com/Collado-Labs/PyGebra"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pygebra-es-dark.svg"><img src="assets/pygebra-es-light.svg" alt="PyGebra"></picture></a>
 
-Una calculadora educativa de álgebra lineal que muestra cada paso en lugar de dar solo el resultado: reducción por filas, LU, Cramer, inversas, búsqueda de raíces y operaciones con conjuntos, con fracciones exactas y algoritmos escritos a mano en Python estándar. Se distribuye como un instalador para Windows que funciona sin internet, y lleva 20 versiones publicadas y 100 archivos de pruebas. Es el proyecto donde trabajo como orquestador de agentes de IA.<br>
-<sub>Con rodolfo-collado y agentes de IA · Python · repositorio de Collado-Labs: <a href="https://github.com/Collado-Labs/Algebra-Lineal">Algebra-Lineal</a></sub>
+Una calculadora educativa de álgebra lineal que muestra cada paso en lugar de dar solo el resultado: reducción por filas, LU, Cramer, inversas, búsqueda de raíces y operaciones con conjuntos, con fracciones exactas y algoritmos escritos a mano en Python estándar. Se distribuye como un instalador para Windows que funciona sin internet, con versiones publicadas y pruebas automatizadas. Es el proyecto donde trabajo como orquestador de agentes de IA.<br>
+<sub>Con rodolfo-collado y agentes de IA · Python · repositorio de Collado-Labs: <a href="https://github.com/Collado-Labs/PyGebra">PyGebra</a></sub>
 
 <a href="https://github.com/ErvingMiranda/Maestro-CLI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/maestro-es-dark.svg"><img src="assets/maestro-es-light.svg" alt="Maestro"></picture></a>
 
@@ -49,8 +49,8 @@ No todos los proyectos necesitan el mismo enfoque. A veces programo directamente
 ```
 hipótesis     se aprende más si la calculadora muestra el procedimiento
 método        algoritmos a mano en python estándar · fracciones exactas
-experimento   los agentes implementan, las pruebas deciden · 100 archivos de pruebas
-observación   20 versiones publicadas · la última, v0.18.0 · funciona sin internet
+experimento   los agentes implementan, las pruebas deciden
+observación   cada versión sale con su instalador · funciona sin internet
 conclusión    se publica. y después se vuelve a publicar.
 ```
 

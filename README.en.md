@@ -9,7 +9,7 @@
 
 I'm a Systems Engineering student at Universidad Americana (UAM) in Managua, Nicaragua. In my projects I combine programming with AI tools: I set goals, design solutions, take part in development, and review the results before merging them.
 
-Python · Java · C# &nbsp;—&nbsp; currently working on [Maestro](https://github.com/ErvingMiranda/Maestro-CLI) and [PyGebra](https://github.com/Collado-Labs/Algebra-Lineal).
+Python · Java · C# &nbsp;—&nbsp; currently working on [Maestro](https://github.com/ErvingMiranda/Maestro-CLI) and [PyGebra](https://github.com/Collado-Labs/PyGebra).
 
 ## Selected work
 
@@ -22,15 +22,15 @@ My first desktop assistant. The original version is archived while I work on its
 A collaborative planner for students: goals, events, reminders and shared activities. It began at a hackathon with team FluxBoard as a FastAPI + Expo app, and we rebuilt it for a university course with team NullException in .NET MAUI, embedding PROMPTY Lite, a light version of team PROMPTY's assistant, with their permission. All three teams are credited in the project's README.<br>
 <sub>Three teams · C#, .NET MAUI, SQLite, Python · <a href="https://github.com/ErvingMiranda/MyPlanU-NullException">ErvingMiranda/MyPlanU-NullException</a></sub>
 
-<a href="https://github.com/robertofabiot/moica-hackathon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/moica-en-dark.svg"><img src="assets/moica-en-light.svg" alt="MOICA"></picture></a>
+<a href="https://github.com/ceiba-ni/moica"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/moica-en-dark.svg"><img src="assets/moica-en-light.svg" alt="MOICA"></picture></a>
 
-A web app designed to be used from a phone that connects clients with independent workers and small trades in Managua, and builds trust between them: manual identity verification, tracked service requests, chat after acceptance and mutual ratings. We built it at Nova Studios for Hackathon Nicaragua 2026.<br>
-<sub>Team project (Nova Studios) · Java 21, Spring Boot, React, PostgreSQL · repository by robertofabiot: <a href="https://github.com/robertofabiot/moica-hackathon">moica-hackathon</a></sub>
+A web app designed to be used from a phone that connects clients with independent workers and small trades in Managua, and builds trust between them: manual identity verification, tracked service requests, chat after acceptance and mutual ratings. We built it for Hackathon Nicaragua 2026, and it is now a Ceiba project.<br>
+<sub>Team project (Ceiba) · Java 21, Spring Boot, React, PostgreSQL · repository by Ceiba: <a href="https://github.com/ceiba-ni/moica">moica</a></sub>
 
-<a href="https://github.com/Collado-Labs/Algebra-Lineal"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pygebra-en-dark.svg"><img src="assets/pygebra-en-light.svg" alt="PyGebra"></picture></a>
+<a href="https://github.com/Collado-Labs/PyGebra"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pygebra-en-dark.svg"><img src="assets/pygebra-en-light.svg" alt="PyGebra"></picture></a>
 
-An educational calculator for linear algebra that shows every step instead of just the answer: row reduction, LU, Cramer, inverses, root-finding and set operations, with exact fractions and algorithms written by hand in standard Python. It ships as an offline Windows installer, with 20 releases and 100 test files so far. This is the project where I work as an orchestrator of AI agents.<br>
-<sub>With rodolfo-collado and AI agents · Python · repository owned by Collado-Labs: <a href="https://github.com/Collado-Labs/Algebra-Lineal">Algebra-Lineal</a></sub>
+An educational calculator for linear algebra that shows every step instead of just the answer: row reduction, LU, Cramer, inverses, root-finding and set operations, with exact fractions and algorithms written by hand in standard Python. It ships as an offline Windows installer, with published releases and automated tests. This is the project where I work as an orchestrator of AI agents.<br>
+<sub>With rodolfo-collado and AI agents · Python · repository owned by Collado-Labs: <a href="https://github.com/Collado-Labs/PyGebra">PyGebra</a></sub>
 
 <a href="https://github.com/ErvingMiranda/Maestro-CLI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/maestro-en-dark.svg"><img src="assets/maestro-en-light.svg" alt="Maestro"></picture></a>
 
@@ -49,8 +49,8 @@ Not every project needs the same approach. Sometimes I code directly; other time
 ```
 hypothesis   students learn more if the calculator shows its work
 method       algorithms by hand in standard python · exact fractions
-experiment   agents implement, tests decide · 100 test files
-observation  20 releases · latest v0.18.0 · works offline
+experiment   agents implement, tests decide
+observation  every release ships its installer · works offline
 conclusion   ship it. then ship it again.
 ```
 
