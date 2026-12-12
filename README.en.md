@@ -22,7 +22,7 @@ My first desktop assistant. The original version is archived while I work on its
 A collaborative planner for students: goals, events, reminders and shared activities. It began at a hackathon with team FluxBoard as a FastAPI + Expo app, and we rebuilt it for a university course with team NullException in .NET MAUI, embedding PROMPTY Lite, a light version of team PROMPTY's assistant, with their permission. All three teams are credited in the project's README.<br>
 <sub>Three teams · C#, .NET MAUI, SQLite, Python · <a href="https://github.com/ErvingMiranda/MyPlanU-NullException">ErvingMiranda/MyPlanU-NullException</a></sub>
 
-<a href="https://github.com/robertofabiot/moica-hackathon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/moica-en-dark.svg"><img src="assets/moica-en-light.svg" alt="MOICA"></picture></a>
+<a href="https://github.com/ceiba-ni/moica"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/moica-en-dark.svg"><img src="assets/moica-en-light.svg" alt="MOICA"></picture></a>
 
 A web app designed to be used from a phone that connects clients with independent workers and small trades in Managua, and builds trust between them: manual identity verification, tracked service requests, chat after acceptance and mutual ratings. We built it for Hackathon Nicaragua 2026, and it is now a Ceiba project.<br>
 <sub>Team project (Ceiba) · Java 21, Spring Boot, React, PostgreSQL · repository by Ceiba: <a href="https://github.com/ceiba-ni/moica">moica</a></sub>
