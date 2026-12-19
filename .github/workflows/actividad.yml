@@ -1,7 +1,11 @@
 name: Actividad pública del perfil
 on:
   schedule:
-    - cron: '23 * * * *'
+    # GitHub usa UTC; Managua es UTC-6 todo el año.
+    # Tres revisiones que parten el día; solo hay commit si cambió algo.
+    - cron: '0 14 * * *'   # 08:00
+    - cron: '0 22 * * *'   # 16:00
+    - cron: '59 5 * * *'   # 23:59
   workflow_dispatch:
 permissions:
   contents: write
