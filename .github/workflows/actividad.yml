@@ -2,8 +2,10 @@ name: Actividad pública del perfil
 on:
   schedule:
     # GitHub usa UTC; Managua es UTC-6 todo el año.
-    - cron: '5 6 * * *'   # 00:05: empieza el día y el fuego se apaga
-    - cron: '5 0 * * *'   # 18:05: si ya hubo commits o PR hoy, el fuego se enciende
+    # Tres revisiones que parten el día; solo hay commit si cambió algo.
+    - cron: '0 14 * * *'   # 08:00
+    - cron: '0 22 * * *'   # 16:00
+    - cron: '59 5 * * *'   # 23:59
   workflow_dispatch:
 permissions:
   contents: write
