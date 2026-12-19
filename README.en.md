@@ -44,3 +44,5 @@ My Windows toolkit for working with Codex and Claude Code. I use it to review fi
 <a href="https://github.com/robertofabiot"><img src="https://avatars.githubusercontent.com/u/203884931?v=4" width="36" height="36" align="middle" alt="Roberto"></a> &nbsp; [Roberto · @robertofabiot](https://github.com/robertofabiot) &nbsp; ↔ &nbsp; [Moica](https://github.com/ceiba-ni/moica)
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer-en-dark.svg"><img src="assets/footer-en-light.svg" alt="Ezone — the layer between"></picture>
+
+<p align="right"><sub><a href="https://ervingmiranda.github.io/">Off-grid ↗</a></sub></p>
