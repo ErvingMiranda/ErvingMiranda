@@ -1,0 +1,30 @@
+name: Actividad pública del perfil
+on:
+  schedule:
+    - cron: '23 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: profile-activity
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.repository == 'ErvingMiranda/ErvingMiranda' && github.ref == 'refs/heads/main' && vars.ACTIVIDAD_PUBLICA == 'si'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Consultar solo los cinco repositorios públicos
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/actividad.py
+      - name: Guardar los gráficos si hay cambios
+        run: |
+          set -eu
+          git add assets/activity-{es,en}-{light,dark}.svg assets/activity.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Actualiza las cifras del perfil'
+          git push origin "HEAD:$GITHUB_REF_NAME"
