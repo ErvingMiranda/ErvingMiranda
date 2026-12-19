@@ -82,9 +82,16 @@ def summarize(raw, today):
     for d in days:
         run=run+1 if d else 0
         best=max(run,best)
+    # Si hoy todavía no hay actividad, la racha de ayer sigue viva (con el fuego apagado) hasta que termine el día.
+    hot=bool(days[-1])
+    if not hot:
+        run=0
+        for d in reversed(days[:-1]):
+            if not d:break
+            run+=1
     rows=sorted([(REPOS[n],counts[0][n],counts[1][n]) for n in REPOS],key=lambda a:(-a[1],-a[2],a[0]))
     return dict(start=start.isoformat(),end=today.isoformat(),commits=sum(counts[0].values()),merges=merges,
-                prs=sum(counts[1].values()),days=days,active=sum(bool(n) for n in days),run=run,best=best,rows=rows)
+                prs=sum(counts[1].values()),days=days,active=sum(bool(n) for n in days),run=run,hot=hot,best=best,rows=rows)
 
 def graph(data,lang,mode):
     en=lang=='en'
@@ -123,7 +130,7 @@ def graph(data,lang,mode):
     for i,(key,s) in enumerate([('commits','Commits'),('prs',label('PR creados','PRs opened')),('active',label('Días activos','Active days'))]):
         p+=txt(290+i*205,86,data[key],44,accent if i==0 else fg,700)+txt(290+i*205,112,s,17,muted)
     # Racha con fueguito; se apaga en gris cuando la racha actual es cero.
-    hot=data['run']>0
+    hot=data['hot']
     p+=f'<rect x="290" y="134" width="610" height="80" rx="12" fill="none" stroke="{line}" stroke-width="1.5"/>'
     p+=(f'<g transform="translate(306 148) scale(1.2)">'
         f'<path d="M16 1C18 9 30 14 30 27A14 14 0 0 1 2 27C2 20 6 15 9 12C9 17 11 20 14 21C12 13 13 7 16 1Z" fill="{"#ff7a1a" if hot else line}"/>'
