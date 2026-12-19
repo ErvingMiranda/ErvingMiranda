@@ -7,69 +7,42 @@
   <img src="assets/hero-en-light.svg" alt="Erving Miranda is Ezone: a Systems Engineering student in Managua who codes, designs solutions, and coordinates AI agents to bring his ideas to life. Portrait made of 289 Rubik's cubes.">
 </picture>
 
-I'm a Systems Engineering student at Universidad Americana (UAM) in Managua, Nicaragua. In my projects I combine programming with AI tools: I set goals, design solutions, take part in development, and review the results before merging them.
+I study Systems Engineering at UAM in Managua. I work with **Python, Java and C#**.
 
-Python · Java · C# &nbsp;—&nbsp; currently working on [Maestro](https://github.com/ErvingMiranda/Maestro-CLI) and [PyGebra](https://github.com/Collado-Labs/PyGebra).
+## Selected projects
 
-## Selected work
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/prompty-en-dark.svg"><img src="assets/prompty-en-light.svg" alt="PROMPTY · being redesigned"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/prompty-en-dark.svg"><img src="assets/prompty-en-light.svg" alt="Prompty · being redesigned"></picture>
-
-My first desktop assistant. The original version is archived while I work on its successor.
+My first desktop assistant. I archived the original and I’m working on the next version.
 
 <a href="https://github.com/ErvingMiranda/MyPlanU-NullException"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/myplanu-en-dark.svg"><img src="assets/myplanu-en-light.svg" alt="MyPlanU"></picture></a>
 
-A collaborative planner for students: goals, events, reminders and shared activities. It began at a hackathon with team FluxBoard as a FastAPI + Expo app, and we rebuilt it for a university course with team NullException in .NET MAUI, embedding PROMPTY Lite, a light version of team PROMPTY's assistant, with their permission. All three teams are credited in the project's README.<br>
-<sub>Three teams · C#, .NET MAUI, SQLite, Python · <a href="https://github.com/ErvingMiranda/MyPlanU-NullException">ErvingMiranda/MyPlanU-NullException</a></sub>
+A student planner. We built the hackathon version with FluxBoard using FastAPI and Expo. With NullException we rebuilt it in .NET MAUI and included PROMPTY Lite with the team’s permission. [Credits for all three teams](https://github.com/ErvingMiranda/MyPlanU-NullException#readme).
 
 <a href="https://github.com/ceiba-ni/moica"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/moica-en-dark.svg"><img src="assets/moica-en-light.svg" alt="MOICA"></picture></a>
 
-A web app designed to be used from a phone that connects clients with independent workers and small trades in Managua, and builds trust between them: manual identity verification, tracked service requests, chat after acceptance and mutual ratings. We built it for Hackathon Nicaragua 2026, and it is now a Ceiba project.<br>
-<sub>Team project (Ceiba) · Java 21, Spring Boot, React, PostgreSQL · repository by Ceiba: <a href="https://github.com/ceiba-ni/moica">moica</a></sub>
+A Ceiba app for hiring local service providers in Managua, with identity checks, chat and two-way reviews. We started it at Hackathon Nicaragua 2026.
 
 <a href="https://github.com/Collado-Labs/PyGebra"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pygebra-en-dark.svg"><img src="assets/pygebra-en-light.svg" alt="PyGebra"></picture></a>
 
-An educational calculator for linear algebra that shows every step instead of just the answer: row reduction, LU, Cramer, inverses, root-finding and set operations, with exact fractions and algorithms written by hand in standard Python. It ships as an offline Windows installer, with published releases and automated tests. This is the project where I work as an orchestrator of AI agents.<br>
-<sub>With rodolfo-collado and AI agents · Python · repository owned by Collado-Labs: <a href="https://github.com/Collado-Labs/PyGebra">PyGebra</a></sub>
+An offline linear algebra calculator for Windows. Rodolfo and I build it in Python to show the steps and keep fractions exact.
 
 <a href="https://github.com/ErvingMiranda/Maestro-CLI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/maestro-en-dark.svg"><img src="assets/maestro-en-light.svg" alt="Maestro"></picture></a>
 
-A local Windows toolbox for my work with Claude Code and Codex CLI: it opens documents in its own viewer, explores what the agents produced, checks the environment, and hands the repository to Orca for orchestration. When Orca isn't available, it falls back to a native terminal core where code-writing tasks run in an isolated worktree. It never commits, pushes or merges on its own.<br>
-<sub>Solo project with AI agents · Windows PowerShell, WPF</sub>
+My Windows toolkit for working with Codex and Claude Code. I use it to review files, check my environment and open a repository in Orca.
 
-## How I work
+## 30 days of activity
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/method-en-dark.svg"><img src="assets/method-en-light.svg" alt="Intent on top, development below, and me in the middle layer designing, coordinating and reviewing"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-en-dark.svg"><img src="assets/activity-en-light.svg" alt="Commits, PRs, active days, streak and activity by project. Data is also available in the activity file."></picture>
 
-Not every project needs the same approach. Sometimes I code directly; other times I work with AI agents to build and test solutions. What matters is having clear goals, understanding what is being built, and reviewing the results.
+<sub>Commits and PRs in these five public projects, not all of GitHub. [View data](assets/activity.json)</sub>
 
-<details>
-<summary>Lab notebook — PyGebra</summary>
+### People I work with
 
-```
-hypothesis   students learn more if the calculator shows its work
-method       algorithms by hand in standard python · exact fractions
-experiment   agents implement, tests decide
-observation  every release ships its installer · works offline
-conclusion   ship it. then ship it again.
-```
+<a href="https://github.com/rodolfo-collado"><img src="https://avatars.githubusercontent.com/u/274259232?v=4" width="36" height="36" align="middle" alt="Rodolfo"></a> &nbsp; [Rodolfo · @rodolfo-collado](https://github.com/rodolfo-collado) &nbsp; ↔ &nbsp; [PyGebra](https://github.com/Collado-Labs/PyGebra)
 
-</details>
-
-## The path so far
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/path-en-dark.svg"><img src="assets/path-en-light.svg" alt="Seven milestones from 2025 to 2026 charted as a constellation: first repositories, PROMPTY, MyPlanU with two teams, MOICA, PyGebra and coordinating judges and mentors at NASA Space Apps Challenge 2026 in Managua. Look at its shape."></picture>
-
-## Off-grid
-
-When I'm not coding: Rubik's cubes, chess, math and science, mythology, trading cards, and more fictional universes than I can count.
-
-<details>
-<summary>One more thing</summary>
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-en-dark.svg"><img src="assets/card-en-light.svg" width="300" alt="A trading card that does not exist. Spellcaster / Orchestrator, level 7."></picture><br>
-<sub>Level 7. If you know, you know.</sub>
-</p>
-</details>
+<a href="https://github.com/robertofabiot"><img src="https://avatars.githubusercontent.com/u/203884931?v=4" width="36" height="36" align="middle" alt="Roberto"></a> &nbsp; [Roberto · @robertofabiot](https://github.com/robertofabiot) &nbsp; ↔ &nbsp; [Moica](https://github.com/ceiba-ni/moica)
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer-en-dark.svg"><img src="assets/footer-en-light.svg" alt="Ezone — the layer between"></picture>
+
+<p align="right"><sub><a href="https://ervingmiranda.github.io/">Off-grid ↗</a></sub></p>
