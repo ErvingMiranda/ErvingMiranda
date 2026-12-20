@@ -45,4 +45,4 @@ Mi caja de herramientas para trabajar con Codex y Claude Code en Windows. Desde 
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer-es-dark.svg"><img src="assets/footer-es-light.svg" alt="Ezone — la capa del medio"></picture>
 
-<p align="right"><sub><a href="https://ervingmiranda.github.io/">Fuera de línea ↗</a></sub></p>
+<p align="right"><a href="https://ervingmiranda.github.io/">Fuera de línea ↗</a></p>
