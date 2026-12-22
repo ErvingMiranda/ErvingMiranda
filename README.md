@@ -35,7 +35,7 @@ Mi caja de herramientas para trabajar con Codex y Claude Code en Windows. Desde 
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-es-dark.svg"><img src="assets/activity-es-light.svg" alt="Commits, PR, días activos, racha y actividad por proyecto. Los datos también están en el archivo de actividad."></picture>
 
-<sub>Commits y PR en estos cinco proyectos públicos, no todo GitHub. [Ver datos](assets/activity.json)</sub>
+<sub>Commits únicos en la rama principal y `develop` (si existe), y PR en estos cinco proyectos públicos. No todo GitHub. [Ver datos](assets/activity.json)</sub>
 
 ### Con quiénes trabajo
 

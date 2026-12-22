@@ -35,7 +35,7 @@ My Windows toolkit for working with Codex and Claude Code. I use it to review fi
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-en-dark.svg"><img src="assets/activity-en-light.svg" alt="Commits, PRs, active days, streak and activity by project. Data is also available in the activity file."></picture>
 
-<sub>Commits and PRs in these five public projects, not all of GitHub. [View data](assets/activity.json)</sub>
+<sub>Unique commits on the main branch and `develop` (when present), and PRs in these five public projects. Not all of GitHub. [View data](assets/activity.json)</sub>
 
 ### People I work with
 

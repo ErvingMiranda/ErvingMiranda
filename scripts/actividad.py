@@ -3,7 +3,8 @@ from collections import Counter
 from datetime import datetime, date, timedelta, timezone
 import os, json, argparse, time
 from pathlib import Path
-from urllib.parse import urlencode
+from urllib.parse import quote, urlencode
+from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
 
@@ -34,15 +35,26 @@ def collect(now):
         meta=api('repos/'+name)
         if meta.get('private') is not False or meta['full_name'].lower()!=name.lower():
             raise ValueError('Repository visibility or name changed')
-        # Freeze the branch tip so pagination cannot shift as changes land.
-        head=api('repos/'+name+'/commits/'+meta['default_branch'])['sha']
-        for page in range(1,101):
-            items=api('repos/'+name+'/commits',sha=head,since=utc(start),until=utc(now),per_page=100,page=page)
-            for c in items:
-                if (c.get('author') or {}).get('login','').lower()==USER.lower():
-                    out['commits'].append([name,c['sha'],c['commit']['committer']['date'],len(c['parents'])])
-            if len(items)<100:break
-        else: raise RuntimeError('Too many commits for a complete count')
+        # Freeze the default/main/develop tips; only an absent optional branch is skipped.
+        heads=set()
+        seen=set()
+        for branch in dict.fromkeys((meta['default_branch'], 'main', 'develop')):
+            try:
+                head=api('repos/'+name+'/branches/'+quote(branch,safe=''))['commit']['sha']
+            except HTTPError as exc:
+                if exc.code==404 and branch!=meta['default_branch']:
+                    continue
+                raise
+            if head in heads:continue
+            heads.add(head)
+            for page in range(1,101):
+                items=api('repos/'+name+'/commits',sha=head,since=utc(start),until=utc(now),per_page=100,page=page)
+                for c in items:
+                    if c['sha'] not in seen and (c.get('author') or {}).get('login','').lower()==USER.lower():
+                        seen.add(c['sha'])
+                        out['commits'].append([name,c['sha'],c['commit']['committer']['date'],len(c['parents'])])
+                if len(items)<100:break
+            else: raise RuntimeError('Too many commits for a complete count')
     # Search per repository to respect GitHub search limits.
     for name in repos:
         query=f'is:pr is:public repo:{name} author:{USER} created:{utc(start)}..{utc(now)}'
