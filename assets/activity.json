@@ -1,11 +1,10 @@
 {
-  "start": "2026-11-23",
-  "end": "2026-12-22",
-  "commits": 475,
-  "merges": 117,
-  "prs": 87,
+  "start": "2026-11-24",
+  "end": "2026-12-23",
+  "commits": 449,
+  "merges": 109,
+  "prs": 83,
   "days": [
-    31,
     13,
     0,
     61,
@@ -34,22 +33,23 @@
     8,
     6,
     9,
-    40
+    41,
+    0
   ],
-  "active": 19,
+  "active": 18,
   "run": 5,
-  "hot": true,
+  "hot": false,
   "best": 6,
   "rows": [
     [
       "PyGebra",
-      329,
-      62
+      303,
+      57
     ],
     [
       "Moica",
       72,
-      14
+      15
     ],
     [
       "RedDonantes",
