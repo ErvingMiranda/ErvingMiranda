@@ -23,10 +23,13 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: python3 scripts/actividad.py
+      - name: Actualizar la posición en committers.top
+        continue-on-error: true  # si falla, queda el último dato válido
+        run: python3 scripts/committers.py
       - name: Guardar los gráficos si hay cambios
         run: |
           set -eu
-          git add assets/activity-{es,en}-{light,dark}.svg assets/activity.json
+          git add assets/activity-{es,en}-{light,dark}.svg assets/activity.json assets/committers.json assets/committers-data.json
           if git diff --cached --quiet; then exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'

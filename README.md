@@ -9,6 +9,8 @@
 
 Estudio Ingeniería en Sistemas en la UAM, en Managua. Trabajo con **Python, Java y C#**.
 
+<p><a href="https://committers.top/nicaragua#ErvingMiranda"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FErvingMiranda%2FErvingMiranda%2Fmain%2Fassets%2Fcommitters.json" alt="Posición en el ranking de committers.top para Nicaragua" align="middle"></a> &nbsp; <sub>commits públicos del último año · ranking externo · <a href="assets/committers-data.json">datos y fecha</a></sub></p>
+
 ## Proyectos destacados
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/prompty-es-dark.svg"><img src="assets/prompty-es-light.svg" alt="PROMPTY · en renovación"></picture>

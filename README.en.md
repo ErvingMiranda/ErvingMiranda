@@ -9,6 +9,8 @@
 
 I study Systems Engineering at UAM in Managua. I work with **Python, Java and C#**.
 
+<p><a href="https://committers.top/nicaragua#ErvingMiranda"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FErvingMiranda%2FErvingMiranda%2Fmain%2Fassets%2Fcommitters.json" alt="Rank on committers.top for Nicaragua" align="middle"></a> &nbsp; <sub>public commits in the last year · external ranking · <a href="assets/committers-data.json">data and date</a></sub></p>
+
 ## Selected projects
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/prompty-en-dark.svg"><img src="assets/prompty-en-light.svg" alt="PROMPTY · being redesigned"></picture>
