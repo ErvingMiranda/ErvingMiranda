@@ -1,9 +1,9 @@
 {
   "start": "2026-11-24",
   "end": "2026-12-23",
-  "commits": 449,
-  "merges": 109,
-  "prs": 83,
+  "commits": 474,
+  "merges": 114,
+  "prs": 85,
   "days": [
     13,
     0,
@@ -33,12 +33,12 @@
     8,
     6,
     9,
-    41,
-    0
+    62,
+    6
   ],
-  "active": 18,
-  "run": 5,
-  "hot": false,
+  "active": 19,
+  "run": 6,
+  "hot": true,
   "best": 6,
   "rows": [
     [
@@ -48,8 +48,8 @@
     ],
     [
       "Moica",
-      72,
-      15
+      97,
+      17
     ],
     [
       "RedDonantes",
