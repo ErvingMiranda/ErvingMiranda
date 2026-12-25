@@ -13,7 +13,8 @@ try: TZ = ZoneInfo("America/Managua")
 except KeyError: TZ = timezone(timedelta(hours=-6))  # Windows sin tzdata; Managua no cambia de horario desde 2006
 USER = 'ErvingMiranda'
 REPOS = {"Collado-Labs/PyGebra":"PyGebra", "ceiba-ni/moica":"Moica",
-         "ErvingMiranda/Maestro-CLI":"Maestro", "ErvingMiranda/MyPlanU-NullException":"MyPlanU",
+         "ErvingMiranda/Maestro-Toolbox":"Maestro", "ErvingMiranda/Maestro-CLI":"Maestro",  # el segundo está archivado
+         "ErvingMiranda/MyPlanU-NullException":"MyPlanU",
          "ErvingMiranda/RedDonantes":"RedDonantes"}
 
 def api(route, **params):
@@ -101,7 +102,9 @@ def summarize(raw, today):
         for d in reversed(days[:-1]):
             if not d:break
             run+=1
-    rows=sorted([(REPOS[n],counts[0][n],counts[1][n]) for n in REPOS],key=lambda a:(-a[1],-a[2],a[0]))
+    # Un proyecto puede haber cambiado de repositorio: se suma por nombre.
+    named=[(p,*(sum(c[n] for n in REPOS if REPOS[n]==p) for c in counts)) for p in dict.fromkeys(REPOS.values())]
+    rows=sorted(named,key=lambda a:(-a[1],-a[2],a[0]))
     return dict(start=start.isoformat(),end=today.isoformat(),commits=sum(counts[0].values()),merges=merges,
                 prs=sum(counts[1].values()),days=days,active=sum(bool(n) for n in days),run=run,hot=hot,best=best,rows=rows)
 

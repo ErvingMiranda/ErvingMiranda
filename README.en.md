@@ -29,9 +29,9 @@ A Ceiba app for hiring local service providers in Managua, with identity checks,
 
 An offline linear algebra calculator for Windows. Rodolfo and I build it in Python to show the steps and keep fractions exact.
 
-<a href="https://github.com/ErvingMiranda/Maestro-CLI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/maestro-en-dark.svg"><img src="assets/maestro-en-light.svg" alt="Maestro"></picture></a>
+<a href="https://github.com/ErvingMiranda/Maestro-Toolbox"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/maestro-en-dark.svg"><img src="assets/maestro-en-light.svg" alt="Maestro"></picture></a>
 
-My Windows toolkit for working with Codex and Claude Code. I use it to review files, check my environment and open a repository in Orca.
+My toolbox for the terminal and the desktop. I hand it a document, some math, a color or a formula and it knows what to do. It also tells me which Moodle assignments are due.
 
 ## 30 days of activity
 
