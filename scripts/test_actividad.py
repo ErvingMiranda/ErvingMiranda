@@ -24,6 +24,11 @@ class Stats(unittest.TestCase):
  def test_profile_repo(self):
   # El commit del bot vive en el repositorio del perfil: no es uno de los cinco y no puede encender la racha.
   with self.assertRaises(ValueError):summarize(dict(repos=list(REPOS),commits=[['ErvingMiranda/ErvingMiranda','bot','2026-12-18T12:00:00Z',1]],prs=[]),date(2026,12,18))
+ def test_moved_project_is_one_row(self):
+  when='2026-12-18T12:00:00Z'
+  commits=[['ErvingMiranda/Maestro-CLI','a',when,1],['ErvingMiranda/Maestro-Toolbox','b',when,1]]
+  rows=summarize(dict(repos=list(REPOS),commits=commits,prs=[]),date(2026,12,18))['rows']
+  self.assertEqual((rows[0],len(rows)),(('Maestro',2,0),5))
  def test_boundary(self):
   with self.assertRaises(ValueError):summarize(dict(repos=list(REPOS),commits=[],prs=[[list(REPOS)[0],1,'2026-12-19T06:00:00Z']]),date(2026,12,18))
  def test_empty(self):

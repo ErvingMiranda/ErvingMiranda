@@ -29,9 +29,9 @@ Una aplicación de Ceiba para contratar servicios en Managua. Permite verificar 
 
 Una calculadora de álgebra lineal para Windows que muestra los pasos y conserva las fracciones exactas. La desarrollo con Rodolfo en Python. Funciona sin internet.
 
-<a href="https://github.com/ErvingMiranda/Maestro-CLI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/maestro-es-dark.svg"><img src="assets/maestro-es-light.svg" alt="Maestro"></picture></a>
+<a href="https://github.com/ErvingMiranda/Maestro-Toolbox"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/maestro-es-dark.svg"><img src="assets/maestro-es-light.svg" alt="Maestro"></picture></a>
 
-Mi caja de herramientas para trabajar con Codex y Claude Code en Windows. Desde ahí reviso archivos, compruebo el entorno y abro el repositorio en Orca.
+Mi caja de herramientas para la terminal y el escritorio. Le doy un documento, una cuenta, un color o una fórmula y sabe qué hacer. También me dice qué tareas tengo pendientes en Moodle.
 
 ## 30 días de actividad
 
