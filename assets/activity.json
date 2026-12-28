@@ -3,7 +3,7 @@
   "end": "2026-12-27",
   "commits": 630,
   "merges": 122,
-  "prs": 103,
+  "prs": 106,
   "days": [
     52,
     64,
@@ -34,12 +34,12 @@
     44,
     83,
     54,
-    0
+    3
   ],
-  "active": 20,
-  "run": 9,
-  "hot": false,
-  "best": 9,
+  "active": 21,
+  "run": 10,
+  "hot": true,
+  "best": 10,
   "rows": [
     [
       "PyGebra",
@@ -49,7 +49,7 @@
     [
       "Moica",
       205,
-      23
+      25
     ],
     [
       "RedDonantes",
@@ -59,7 +59,7 @@
     [
       "Maestro",
       42,
-      21
+      22
     ],
     [
       "MyPlanU",
