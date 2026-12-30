@@ -1,8 +1,8 @@
 {
   "start": "2026-11-30",
   "end": "2026-12-29",
-  "commits": 556,
-  "merges": 109,
+  "commits": 557,
+  "merges": 110,
   "prs": 97,
   "days": [
     45,
@@ -34,16 +34,16 @@
     64,
     18,
     8,
-    0
+    1
   ],
-  "active": 20,
-  "run": 11,
-  "hot": false,
-  "best": 11,
+  "active": 21,
+  "run": 12,
+  "hot": true,
+  "best": 12,
   "rows": [
     [
       "Moica",
-      238,
+      239,
       25
     ],
     [
