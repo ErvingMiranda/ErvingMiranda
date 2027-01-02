@@ -1,11 +1,10 @@
 {
-  "start": "2026-12-03",
-  "end": "2027-01-01",
-  "commits": 624,
-  "merges": 115,
-  "prs": 102,
+  "start": "2026-12-04",
+  "end": "2027-01-02",
+  "commits": 592,
+  "merges": 106,
+  "prs": 98,
   "days": [
-    36,
     0,
     0,
     18,
@@ -34,11 +33,12 @@
     30,
     42,
     4,
-    27
+    27,
+    0
   ],
-  "active": 21,
+  "active": 20,
   "run": 15,
-  "hot": true,
+  "hot": false,
   "best": 15,
   "rows": [
     [
@@ -48,8 +48,8 @@
     ],
     [
       "PyGebra",
-      205,
-      39
+      182,
+      37
     ],
     [
       "Maestro",
@@ -57,12 +57,12 @@
       35
     ],
     [
-      "RedDonantes",
-      9,
-      2
+      "MyPlanU",
+      0,
+      0
     ],
     [
-      "MyPlanU",
+      "RedDonantes",
       0,
       0
     ]
